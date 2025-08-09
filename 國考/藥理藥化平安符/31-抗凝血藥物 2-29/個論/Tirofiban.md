@@ -6,7 +6,7 @@ tags:
   - GPIIb/IIIa抑制劑
   - 小分子拮抗劑
 created: 2025-02-25
-updated: 2025-04-01 20:11
+updated: 2025-04-28 20:37
 source:
   - 藥理藥化平安符
 Abstract: 藥物個論
@@ -33,6 +33,7 @@ Abstract: 藥物個論
 #### 🧬 藥化（Medicinal Chemistry）
 
 - 結構中含有 Tyrosine
+- 模仿 RGD（Arg-Gly-Asp）序列的功能基團(蛇毒)
 
 #### ⚡副作用（Adverse Effects）
 - 不知

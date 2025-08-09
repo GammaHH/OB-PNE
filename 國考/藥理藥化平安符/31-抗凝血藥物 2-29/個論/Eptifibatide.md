@@ -6,7 +6,7 @@ tags:
   - GPIIb/IIIa拮抗劑
   - 小分子拮抗劑
 created: 2025-02-25
-updated: 2025-04-01 20:11
+updated: 2025-04-28 20:35
 source:
   - 藥理藥化平安符
 Abstract: 藥物個論
@@ -31,9 +31,10 @@ Abstract: 藥物個論
 
 #### 🧬 藥化（Medicinal Chemistry）
 
-- 模仿蛇毒中的三胺基酸 `真感動`
+- **模仿**蛇毒中的三胺基酸 `真感動`
 - Lys-Gly-Asp
 - Cyclic heptapepide
+
 
 #### ⚡副作用（Adverse Effects）
 - 不知
