@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"c82be0a77856bcee","type":"text","text":"# ① 資料架構 ","x":-1160,"y":-40,"width":360,"height":120},
+		{"id":"352403cf45bb58b9","x":-650,"y":308,"width":568,"height":122,"color":"4","type":"text","text":"##### D 欄選「詞條類別」\n- `暴擊 / 暴傷 / 大攻擊 / 小生命 / 技能 / 解放...`"},
+		{"id":"edb0238ac6b2fe65","x":-611,"y":555,"width":490,"height":280,"color":"4","type":"text","text":"##### 監聽表即時反應\n`FILTER(合法數值表, 詞條類別 = 介面!D3)`\n假設 D3 選 **暴擊**，\n監聽就只吐出：\n`10.5, 9.9, 9.3, 8.7, 8.1, 7.5, 6.9, 6.3`"},
+		{"id":"8a51f9484d9323dc","x":-694,"y":960,"width":657,"height":240,"color":"4","type":"text","text":"##### E 欄下拉只讀該監聽列\n- 因此使用者不可能替「暴擊」選到 21、580 之類不合法數值。\n- 重點：D 決定 E 的選項，即**相依式下拉選單**。"},
+		{"id":"overview","type":"text","text":"# 鳴潮聲骸副詞條數據分析｜30 秒總覽\n\n**目的：把大量人工抄錄的聲骸副詞條 ，變成「不容易輸入錯、可立即標準化、方便後續統計」的資料集。**\n\n核心流程：\n\n**選詞條類別 → 動態限制可選數值 → 自動換算相對強度 → 顏色提示 → 累積樣本做統計**\n\n整份活頁簿不是單純表格，而是：\n**前台「介面」 + 後台「監聽」 + 參照表 + 視覺驗證規則**。","x":-650,"y":-920,"width":840,"height":560,"color":"6"},
+		{"id":"conditional","type":"text","text":"# ③ 條件式格式設定\n\nE3:E1000 共有大量規則，把數值直接轉成視覺強弱。\n\n例如：\n- 最高檔 → 最深 / 最醒目的紫色\n- 中間檔 → 漸淡\n- 最低檔 → 最淺\n\n但不能只看「數字」：\n`50` 可能是小攻擊，也可能是小防禦，\n所以部分規則會同時判斷：\n\n`AND($D3=\"小攻擊\",$E3=50)`\n而不是只寫：\n`$E3=50`\n另外：\n- **M38:T46** 用 `COUNTIF(...) >= 2` 標示重複值\n- F 欄再把實際值映射成 **12.5 / 25 / ... / 100** 的相對強度","x":-37,"y":-17,"width":760,"height":772,"color":"5"},
+		{"id":"explain_order","type":"text","text":"# 跟別人解釋時的最佳順序\n\n1. **先講目的**：我們在收集聲骸副詞條 roll 的分布。\n2. **秀介面 D/E/F**：選類別 → 只能選合法值 → 自動轉成強度。\n3. **再揭露監聽表**：原來動態選單是後台 FILTER 出來的。\n4. **最後講顏色**：顏色同時是強度視覺化與輸入錯誤檢查。\n\n不要一開始講公式。\n先讓對方理解「資料怎麼流」，公式只是實作細節。","x":1240,"y":1175,"width":520,"height":650,"color":"6"},
+		{"id":"architecture","type":"text","text":"\n## 前台：介面 / 介面2 / 介面3\n主要輸入欄：\n- **B**：強化時使用角色\n- **C**：嘗試算法\n- **D**：詞條類別\n- **E**：實際副詞條數值\n- **F**：轉換強度（自動）\n 輔助資料：\n- **H**：角色名單\n- **I:J:K**：`原始數值 → 詞條類別 → 相對強度`\n- **R**：算法清單\n- **M:T**：統計 / 重複檢查 / 開發備註\n\n\n\n","x":-1500,"y":308,"width":680,"height":590,"color":"2"},
+		{"id":"74dfbf9dd6017283","x":-2480,"y":738,"width":719,"height":160,"type":"text","text":"## 模板\n另有 **空白介面 + 空白監聽**，可複製成新的資料收集組。"},
+		{"id":"78a6fef9d2f6b680","x":-2480,"y":273,"width":719,"height":157,"type":"text","text":"## 後台：監聽 / 監聽2 / 監聽3\n**依照 D 欄選擇，產生 E 欄允許的數值清單**。"},
+		{"id":"96fc66a26b7df70f","x":-625,"y":-71,"width":518,"height":151,"type":"text","text":"# ② 互動式下拉選單\n- 依照功能說明"},
+		{"id":"flow","type":"text","text":"# workflow\n\n**人輸入**`角色 / 算法 / 詞條類別(D)` → **監聽** `FILTER 出該詞條所有合法數值` → **E 欄動態下拉** `只允許合法 roll` → **F 欄標準化** `INDEX + FILTER 查表 → 12.5~100 相對強度` → **條件式格式** `立即用顏色看高低 roll / 找異常` → **資料集** `累積到 介面1/2/3` → **後續統計** (尚未實作) `平均、Z 分數、算法比較、機率/趨勢分析`","x":-944,"y":1280,"width":1814,"height":200,"color":"1"}
+	],
+	"edges":[
+		{"id":"e3","fromNode":"overview","fromSide":"bottom","toNode":"conditional","toSide":"top","label":"怎麼一眼看出強弱？"},
+		{"id":"e5","fromNode":"architecture","fromSide":"bottom","toNode":"flow","toSide":"left"},
+		{"id":"e7","fromNode":"conditional","fromSide":"bottom","toNode":"flow","toSide":"top"},
+		{"id":"e9","fromNode":"flow","fromSide":"right","toNode":"explain_order","toSide":"left","label":"拿去口頭說明"},
+		{"id":"06abb2f076a65839","fromNode":"overview","fromSide":"bottom","toNode":"c82be0a77856bcee","toSide":"top","label":"資料放哪裡？"},
+		{"id":"647668cb3c68d37f","fromNode":"78a6fef9d2f6b680","fromSide":"right","toNode":"architecture","toSide":"left","fromEnd":"arrow","label":"條件式觸發"},
+		{"id":"7eab3007fd7fc2e2","fromNode":"74dfbf9dd6017283","fromSide":"top","toNode":"78a6fef9d2f6b680","toSide":"bottom","label":"複製貼上"},
+		{"id":"15cfbb1e2f588667","fromNode":"74dfbf9dd6017283","fromSide":"right","toNode":"architecture","toSide":"left","label":"複製貼上"},
+		{"id":"dab96e25420e7478","fromNode":"c82be0a77856bcee","fromSide":"bottom","toNode":"architecture","toSide":"top","label":"依照欄位說明"},
+		{"id":"abd180102d719483","fromNode":"overview","fromSide":"bottom","toNode":"96fc66a26b7df70f","toSide":"top","label":"怎麼快速輸入資料？"},
+		{"id":"ae8db4d66ffe363f","fromNode":"architecture","fromSide":"right","toNode":"352403cf45bb58b9","toSide":"left"},
+		{"id":"ace19277fca94570","fromNode":"96fc66a26b7df70f","fromSide":"bottom","toNode":"352403cf45bb58b9","toSide":"top","label":"第一層"},
+		{"id":"60724cee47a49ebb","fromNode":"352403cf45bb58b9","fromSide":"bottom","toNode":"edb0238ac6b2fe65","toSide":"top","label":"第二層"},
+		{"id":"8b24c82c4b8b35a2","fromNode":"edb0238ac6b2fe65","fromSide":"bottom","toNode":"8a51f9484d9323dc","toSide":"top","label":"第三層"},
+		{"id":"0166390b64bcf77c","fromNode":"architecture","fromSide":"right","toNode":"edb0238ac6b2fe65","toSide":"left"},
+		{"id":"c11ec4925aa63fca","fromNode":"architecture","fromSide":"right","toNode":"8a51f9484d9323dc","toSide":"left"},
+		{"id":"82780925edfaf459","fromNode":"8a51f9484d9323dc","fromSide":"bottom","toNode":"flow","toSide":"top"}
+	]
+}

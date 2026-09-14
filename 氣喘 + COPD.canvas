@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"d1b84ff5610bbcb0","x":-220,"y":-60,"width":152,"height":93,"type":"text","text":"### 評估"},
+		{"id":"926751d9a96fef7f","x":111,"y":-255,"width":250,"height":60,"type":"text","text":"控制情況"},
+		{"id":"99f838d29ff708b4","x":104,"y":-59,"width":250,"height":60,"type":"text","text":"治療情況"},
+		{"id":"21096115c80d2718","x":83,"y":160,"width":250,"height":60,"type":"text","text":"共病症"},
+		{"id":"cd7b67f041fbcf82","x":640,"y":-500,"width":250,"height":156,"type":"text","text":"ACT、ACQ問卷\nACT 越高越好；ACQ 越低越好"},
+		{"id":"d50b3c83cb470b71","x":415,"y":-559,"width":250,"height":60,"type":"text","text":"2 未來誘發因子"},
+		{"id":"f4a4d6fbc4948c91","x":-186,"y":-683,"width":422,"height":249,"type":"text","text":"##### 相關指標\n- FEV1/FVC → 看有沒有 airflow obstruction\n- FEV1 → 看阻塞嚴重程度、追蹤肺功能"},
+		{"id":"120656047ee0a117","x":-1000,"y":-728,"width":677,"height":729,"type":"text","text":"##### 客觀確認\n1. BD 支氣管擴張劑可逆試驗\n2. **PEF 變異度**\n\t- 每日 > 10% (小孩為 > 13%) (*連續 1–2 週早晚各測量 3 次取最高 值*) - GINA\n\t- **舊／單日**早晚變異：成人 20%、兒童 30%，*每四個禮拜取一早未使用擴張劑/使用後的最低值和晚的最高值做計算*\n\t-   $$\n  \\frac{PEF_{\\text{晚}}-PEF_{\\text{早}}}{(PEF_{\\text{晚}}+PEF_{\\text{早}})/2}\\times100\\%\n  $$\n3. 回診間的肺功能變異\n4. "},
+		{"id":"26b704d6ca455863","x":-860,"y":33,"width":475,"height":347,"type":"text","text":"###### PEF 最佳值\n- 病情控制且穩定 2–3 週期間的最高值\n- 用 prednisolone，再吸入短效 β₂ agonist，15–20 分鐘後重測 PEF (**作為重新估計 personal best PEF 的參考值**)"}
+	],
+	"edges":[
+		{"id":"32dd691cddd2c34a","fromNode":"d1b84ff5610bbcb0","fromSide":"right","toNode":"926751d9a96fef7f","toSide":"left"},
+		{"id":"0fe471c6b72cd2e0","fromNode":"d1b84ff5610bbcb0","fromSide":"right","toNode":"99f838d29ff708b4","toSide":"left"},
+		{"id":"7403547bc2efcac2","fromNode":"d1b84ff5610bbcb0","fromSide":"right","toNode":"21096115c80d2718","toSide":"left"},
+		{"id":"16b77279d76e91ad","fromNode":"926751d9a96fef7f","fromSide":"right","toNode":"cd7b67f041fbcf82","toSide":"left","label":"1 目前控制"},
+		{"id":"442a6fcb536144bf","fromNode":"926751d9a96fef7f","fromSide":"right","toNode":"d50b3c83cb470b71","toSide":"left"}
+	]
+}
