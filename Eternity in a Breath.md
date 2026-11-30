@@ -1,7 +1,30 @@
 ---
 created: 2026-09-22 11:31
-updated: 2026-09-22 13:01
+updated: 2026-10-25 20:29
 ---
+This is my playlist
+- Voaging Star's Farewell
+- Daisy crown
+- There's no moonlight this night
+- Eisodus
+- Brand new sky
+- Unfinished journey
+- Chasing daylight
+- Against the tide
+- In moments does moon persist
+- Heart of Lahai-roi
+- Turning around
+- With glory I shall fall
+- Dancing through fantasies
+- Decensus Ad Nihillum
+- Dasvidaniya
+- First and last gift
+- Paper Plane
+- Unwavering Startorch
+- Nihility and Causality
+- You, me & Causality
+- Eternity in a breath
+
 ## Score info
 
 🎹 **Performance / Video**  
@@ -28,11 +51,8 @@ Perhaps it is a beautiful misunderstanding, but one worth keeping.
 — after Adonis, *احتفاء بالأشياء الغامضة الواضحة* (1988)  
 based on Xue Qingguo’s Chinese translation
 
+[Verse 1
 # LY
-[Verse 1]
-Your voice echoed through my mind
-Led me through abyss of chaos
-Finally you're here with me
 It is too surreal for me to blink
 
 [Chorus]

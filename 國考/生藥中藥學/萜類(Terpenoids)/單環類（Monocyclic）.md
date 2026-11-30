@@ -1,6 +1,6 @@
 ---
 created: 2025-03-04 22:48
-updated: 2025-03-04 22:49
+updated: 2026-11-05 09:57
 ---
 #首刷 
 #今天讀到這裡 
@@ -19,3 +19,5 @@ updated: 2025-03-04 22:49
 - 薄荷（Mentha spp.） → Menthol（薄荷醇），清涼止痛、促進消化。
 - 百里香（Thymus vulgaris） → 含 Carvacrol（麝香油酚），具強效抗菌、防腐作用。
 - 茴香（Foeniculum vulgare） → 含 Anethole（茴香腦），促進腸胃蠕動，具芳香作用。
+
+(學號)@mail.ndmutsgh.edu.tw

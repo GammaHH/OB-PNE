@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","x":0,"y":-390,"width":1700,"height":220,"color":"6","text":"# 錯題速攻｜先看左欄，說出理由後往右看\n\n從TXT中實際答錯或理由混淆的概念重建；以下為改寫自測，不宣稱是講義逐字原題。\n每題答錯就打開指定分圖，沿決策分支補洞。[[00_主決策地圖.canvas|返回主圖]]"},
+		{"id":"q0","type":"text","x":0,"y":0,"width":620,"height":280,"color":"3","text":"## Q1｜受體或酵素？\n\nLDLR不足時，為何血中LDL上升？\nA 肝臟清除LDL減少\nB LPL無法水解TG\n\n再說：ApoC-II活化誰？"},
+		{"id":"a0","type":"text","x":1080,"y":0,"width":620,"height":280,"color":"4","text":"## Q1｜答案與分流\n\nA。LDLR負責顆粒攝取；LPL是水解TG的酵素。\nApoC-II活化LPL；LPL作用於CM／VLDL。\n\n補洞：[[01_代謝與檢驗.canvas]]。"},
+		{"id":"q1","type":"text","x":0,"y":370,"width":620,"height":280,"color":"3","text":"## Q2｜強度、密度、目標\n\nAtorvastatin40 mg讓LDL180→90。\n降幾％？屬何強度？\n若個人目標<70，是否達標？"},
+		{"id":"a1","type":"text","x":1080,"y":370,"width":620,"height":280,"color":"4","text":"## Q2｜答案與分流\n\n下降50%，屬高強度；但90尚未低於70。\n強度看相對降幅，達標看個人絕對目標。\nHigh-intensity和High-density無關。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q2","type":"text","x":0,"y":740,"width":620,"height":280,"color":"3","text":"## Q3｜兩個4–12週\n\n無肌肉症狀、剛開始Statin。\n4–12週要例行追哪一項？\nA 血脂　B 所有人都查CK\n\nCK代表什麼？"},
+		{"id":"a2","type":"text","x":1080,"y":740,"width":620,"height":280,"color":"4","text":"## Q3｜答案與分流\n\nA：評估降脂療效與順從性。\nCK是肌酸激酶，依肌肉症狀／風險檢查。\nCK不等於肌酸酐；不是等到4週才處理肌痛。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q3","type":"text","x":0,"y":1110,"width":620,"height":280,"color":"3","text":"## Q4｜SAMS該直接改Fibrate？\n\nMI病人用Statin3週，無法忍受雙側大腿痛。\nA 永久停用所有Statin\nB 暫停評估，改善後考慮減量／更換\nC 直接用Fibrate全面取代"},
+		{"id":"a3","type":"text","x":1080,"y":1110,"width":620,"height":280,"color":"4","text":"## Q4｜答案與分流\n\nB。先評估嚴重程度、CK、交互作用等。\n有橫紋肌溶解警訊要立即停藥與緊急處理。\n普通SAMS改善後可再評估Statin策略。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q4","type":"text","x":0,"y":1480,"width":620,"height":280,"color":"3","text":"## Q5｜透析的TG很高\n\n血液透析患者TG680。\n可否只因「TG≥500」就把Fenofibrate當首選？\n\n反問：CKD4就等於已透析嗎？"},
+		{"id":"a4","type":"text","x":1080,"y":1480,"width":620,"height":280,"color":"4","text":"## Q5｜答案與分流\n\n不可以。Fenofibrate在重度腎衰／透析禁用。\n評估原因、飲食與其他降TG方案。\nCKD4不等於透析；兩類題目不能直接混用。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q5","type":"text","x":0,"y":1850,"width":620,"height":280,"color":"3","text":"## Q6｜LDL未到190就不用治療？\n\n48歲、無DM／ASCVD，LDL145，\n十年ASCVD風險22%。\n採TXT較早美國流程，如何選強度？"},
+		{"id":"a5","type":"text","x":1080,"y":1850,"width":620,"height":280,"color":"4","text":"## Q6｜答案與分流\n\n高強度Statin。整體風險高，不能只看LDL<190。\n若問2025台灣目標，改用該分級所需條件。\n\n[[03_風險與治療目標.canvas]]"},
+		{"id":"q6","type":"text","x":0,"y":2220,"width":620,"height":280,"color":"3","text":"## Q7｜TG420，避免哪顆？\n\nA Atorvastatin\nB Cholestyramine\n\n選中的藥會讓ADEK吸收增還是減？"},
+		{"id":"a6","type":"text","x":1080,"y":2220,"width":620,"height":280,"color":"4","text":"## Q7｜答案與分流\n\nB。Cholestyramine可能讓TG更高。\n它結合膽酸，ADEK吸收可能減少；也會影響其他口服藥。\n「陰離子交換樹脂」本身是正確敘述。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q7","type":"text","x":0,"y":2590,"width":620,"height":280,"color":"3","text":"## Q8｜Niacin與Orlistat\n\nNiacin：高血糖等於常見體重增加嗎？\nOrlistat：是GLP-1致飽足的藥嗎？\n\n各說一組機轉／副作用。"},
+		{"id":"a7","type":"text","x":1080,"y":2590,"width":620,"height":280,"color":"4","text":"## Q8｜答案與分流\n\nNiacin：潮紅、血糖↑、尿酸↑、肝毒性；\n血糖升高不能推成必定體重增加。\nOrlistat：胃／胰脂肪酶抑制；低脂可減少油便。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q8","type":"text","x":0,"y":2960,"width":620,"height":280,"color":"3","text":"## Q9｜Rosu與Lova誰較少CYP代謝？\n\nA Rosuvastatin　B Lovastatin\n\nRosu是親水還親脂？\n能任何時間服用主要看哪個特性？"},
+		{"id":"a8","type":"text","x":1080,"y":2960,"width":620,"height":280,"color":"4","text":"## Q9｜答案與分流\n\nA。Rosu僅少量CYP代謝，親水性、半衰期長。\nLova主要經CYP3A4。\n服用時間主要看半衰期／劑型，不能只看脂溶性。\n\n[[02_藥物與安全決策.canvas]]"},
+		{"id":"q9","type":"text","x":0,"y":3330,"width":620,"height":280,"color":"3","text":"## Q10｜計算後別分錯級\n\nTC290、HDL32、TG225。\n估計LDL是多少？ATP III分哪級？\n\n另問：若LDL目標<55，Non-HDL目標多少？"},
+		{"id":"a9","type":"text","x":1080,"y":3330,"width":620,"height":280,"color":"4","text":"## Q10｜答案與分流\n\nLDL≈290−32−225/5=213，Very high（≥190）。\n這是數值分類，不是直接判定ASCVD風險層級。\n2025台灣表：Non-HDL目標<85。\n\n[[01_代謝與檢驗.canvas]]"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"q0","toNode":"a0","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e1","fromNode":"q1","toNode":"a1","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e2","fromNode":"q2","toNode":"a2","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e3","fromNode":"q3","toNode":"a3","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e4","fromNode":"q4","toNode":"a4","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e5","fromNode":"q5","toNode":"a5","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e6","fromNode":"q6","toNode":"a6","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e7","fromNode":"q7","toNode":"a7","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e8","fromNode":"q8","toNode":"a8","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"},
+		{"id":"e9","fromNode":"q9","toNode":"a9","fromSide":"right","toSide":"left","toEnd":"arrow","label":"先作答，再看右欄"}
+	]
+}

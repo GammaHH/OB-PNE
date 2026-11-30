@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","x":0,"y":-390,"width":2360,"height":220,"color":"6","text":"# 風險與目標｜先選指引，再選數字\n\n左：2025台灣目標；右：TXT較早美國十年風險流程。兩邊分開用。\n主來源TXT；2025目標表與Non-HDL目標已補查共識。[[00_主決策地圖.canvas|返回主圖]]"},
+		{"id":"which","type":"text","x":620,"y":0,"width":500,"height":280,"color":"3","text":"## ◆ 題目指定哪套指引？\n\n2025台灣 → 左側五層目標。\n較早美國流程 → 右側看強度與十年風險。\nATP III分類 → [[01_代謝與檢驗.canvas]]。\n\n檢驗分類、治療目標、給付條件是不同問題。"},
+		{"id":"ascvd","type":"text","x":620,"y":380,"width":500,"height":260,"color":"3","text":"## ◆ 2025台灣：已有臨床ASCVD？\n\n先看是否已有粥狀硬化相關心血管疾病。\n\n有 → 非常高／極高風險分流。\n無 → 看DM、CKD、嚴重高膽固醇等條件。"},
+		{"id":"extremeq","type":"text","x":0,"y":740,"width":500,"height":280,"color":"3","text":"## 有ASCVD｜◆ 符合極高風險條件？\n\nTXT 提到近期或反覆MI、多支冠狀動脈病變、\nACS合併DM等線索。\n\n完整條件與時間界線請對照講義P.96原表。\n不要只用MI次數決定所有病人。"},
+		{"id":"extreme","type":"text","x":0,"y":1120,"width":500,"height":260,"color":"4","text":"## 符合極高風險\n\nLDL-C 目標 <55。\nNon-HDL-C 目標 <85。\n\nEXAM：TXT 的「曾兩次MI」情境選 <55。\n若題幹資訊不足，不自行補出事件時間。"},
+		{"id":"very","type":"text","x":620,"y":1120,"width":500,"height":260,"color":"4","text":"## ASCVD且未達極高風險條件\n\n非常高風險：LDL-C 目標 <70。\nNon-HDL-C 目標 <100。\n\nTXT例：ACS、血管再通術，\n及符合條件的中風／TIA、PAD。"},
+		{"id":"highq","type":"text","x":1240,"y":740,"width":500,"height":260,"color":"3","text":"## 無ASCVD｜◆ 有高風險條件？\n\nDM、CKD、LDL-C ≥190、CAC ≥400。\n\n先確認沒有更高風險條件。\n腎病／透析用藥仍須另外過安全分支。"},
+		{"id":"high","type":"text","x":1240,"y":1120,"width":500,"height":260,"color":"4","text":"## 高風險\n\nLDL-C 目標 <100。\nNon-HDL-C 目標 <130。\n\nLDL190 是分級線索；不是「降到189就達標」。\nDM本身不等同已發生ASCVD。"},
+		{"id":"count","type":"text","x":1240,"y":1500,"width":500,"height":280,"color":"3","text":"## 無高風險條件｜依危險因子分級\n\n2025共識補充：低風險為1個危險因子，\n中風險為≥2個；先排除較高風險。\n\nTXT未完整列出因子定義；\n因子計數與零因子情況回看原表，不自行猜。"},
+		{"id":"lowmod","type":"text","x":1240,"y":1880,"width":500,"height":260,"color":"4","text":"## 低／中風險的數字\n\n低：LDL <130；Non-HDL <160。\n中：LDL <115；Non-HDL <145。\n\n風險分級先成立，才能選目標。\n生活型態調整是各層共同基礎。"},
+		{"id":"ladder","type":"text","x":0,"y":1540,"width":1120,"height":300,"color":"5","text":"## 五層速背｜風險越高，目標越低\n\n低 → 中 → 高 → 非常高 → 極高\nLDL：130 → 115 → 100 → 70 → 55\nNon-HDL：160 → 145 → 130 → 100 → 85\n\n以上每個數值前面都是「<」。\n2025台灣共識；不是全部病人一律<70。"},
+		{"id":"check","type":"text","x":0,"y":1940,"width":1120,"height":280,"color":"3","text":"## ◆ LDL已達標，其他指標也達標？\n\n極高風險：LDL52、TC145、HDL45。\nLDL52 <55 → 達標。\nNon-HDL=145−45=100；目標<85 → 未達標。\n\n「Non-HDL目標+30」不是把病人的實測LDL+30。"},
+		{"id":"us","type":"text","x":1860,"y":380,"width":500,"height":280,"color":"6","text":"## 較早美國流程｜TXT考題框架\n\n四類線索：Clinical ASCVD、LDL≥190、\nDM適用年齡族群、較高十年ASCVD風險。\n\n這是TXT保留的舊流程複習；\n不把它標成2026最新臨床指引。"},
+		{"id":"usq","type":"text","x":1860,"y":780,"width":500,"height":280,"color":"3","text":"## ◆ 無ASCVD、LDL70–189、無DM？\n\n此流程再看適用年齡與十年風險。\n≥20%：高強度 Statin。\n5%–<20%：再評估風險增強因子與討論。\n\n不是所有≥5%都自動用相同治療。"},
+		{"id":"uscase","type":"text","x":1860,"y":1180,"width":500,"height":260,"color":"4","text":"## 錯題重建｜LDL145，風險22%\n\n依該較早美國流程 → High-intensity Statin。\n\n不能答「不到190，不用積極降低」。\n若改問2025台灣目標，要改用台灣分級資料。"},
+		{"id":"add","type":"text","x":1860,"y":1560,"width":500,"height":280,"color":"1","text":"## 目標與強度是兩個問題\n\nHigh-intensity：預期相對基線降≥50%。\n治療目標：依風險設定的絕對數字。\n\n基線180降到90＝降50%，\n若個人目標<70，仍未達標。"},
+		{"id":"source","type":"text","x":1860,"y":1960,"width":500,"height":260,"color":"6","text":"## 核對來源\n\n[2025台灣血脂管理共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC11923786/)\n\nTXT引用P.96–99；頁碼未逐頁核對PDF。\n完整來源與需回看原表項目：\n[[來源與核對註記]]"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"which","toNode":"ascvd","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"2025台灣"},
+		{"id":"e1","fromNode":"which","toNode":"us","fromSide":"right","toSide":"top","toEnd":"arrow","label":"較早美國"},
+		{"id":"e2","fromNode":"ascvd","toNode":"extremeq","fromSide":"left","toSide":"top","toEnd":"arrow","label":"有"},
+		{"id":"e3","fromNode":"ascvd","toNode":"highq","fromSide":"right","toSide":"top","toEnd":"arrow","label":"無"},
+		{"id":"e4","fromNode":"extremeq","toNode":"extreme","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"是"},
+		{"id":"e5","fromNode":"extremeq","toNode":"very","fromSide":"right","toSide":"top","toEnd":"arrow","label":"否"},
+		{"id":"e6","fromNode":"highq","toNode":"high","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"是"},
+		{"id":"e7","fromNode":"highq","toNode":"count","fromSide":"right","toSide":"right","toEnd":"arrow","label":"否"},
+		{"id":"e8","fromNode":"count","toNode":"lowmod","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"依分級"},
+		{"id":"e9","fromNode":"extreme","toNode":"ladder","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"和其他層一起背"},
+		{"id":"e10","fromNode":"very","toNode":"ladder","fromSide":"bottom","toSide":"top","toEnd":"arrow"},
+		{"id":"e11","fromNode":"ladder","toNode":"check","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"套入計算題"},
+		{"id":"e12","fromNode":"us","toNode":"usq","fromSide":"bottom","toSide":"top","toEnd":"arrow"},
+		{"id":"e13","fromNode":"usq","toNode":"uscase","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"套入22%案例"},
+		{"id":"e14","fromNode":"uscase","toNode":"add","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"再看個人目標"},
+		{"id":"e15","fromNode":"add","toNode":"source","fromSide":"bottom","toSide":"top","toEnd":"arrow"}
+	]
+}
